@@ -1,0 +1,407 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>СТО «Жадный Механик» — Ремонт в Минске. Честные цены в BYN</title>
+    <meta name="description" content="Сервис в Минске: ТО, электрика, кондиционеры, тормоза, диагностика. Цены в белорусских рублях, без сюрпризов. Кузовщину не делаем — честно." />
+    <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Oswald:wght@500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+    <meta property="og:image" content="https://bolt.new/static/og_default.png">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:image" content="https://bolt.new/static/og_default.png">
+  </head>
+  <body>
+
+    <!-- ====================== ХЕДЕР ====================== -->
+    <header class="header" id="top">
+      <div class="container header__inner">
+        <a class="logo" href="#top" aria-label="На главную">
+          <svg class="logo__icon" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+            <circle cx="24" cy="24" r="21" stroke="currentColor" stroke-width="3"/>
+            <path d="M24 8a16 16 0 0 0 0 32 16 16 0 0 1 0-32z" fill="currentColor"/>
+            <circle cx="24" cy="24" r="5" fill="#0d0f12"/>
+          </svg>
+          <span class="logo__text">ЖАДНЫЙ&nbsp;МЕХАНИК<span class="logo__sub">СТО · Минск</span></span>
+        </a>
+        <nav class="nav" id="nav">
+          <a href="#services">Услуги и цены</a>
+          <a href="#why">Почему мы</a>
+          <a href="#reviews">Отзывы</a>
+          <a href="#contacts">Контакты</a>
+        </nav>
+        <div class="header__actions">
+          <a class="phone" href="tel:+375290000000">+375 (29) 000-00-00</a>
+          <a class="btn btn--gold btn--small" href="#booking">Записаться</a>
+          <button class="burger" id="burger" aria-label="Меню" aria-expanded="false">
+            <span></span><span></span><span></span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- ====================== ГЕРОЙ ====================== -->
+    <section class="hero">
+      <div class="hero__bg" aria-hidden="true"></div>
+      <div class="container hero__inner">
+        <div class="hero__content">
+          <p class="hero__tag reveal">СТО · Минск · работаем с 2015 года</p>
+          <h1 class="hero__title reveal">Ваш автомобиль — <em>наш доход</em>.<br/>Поэтому чиним мы его <em>на совесть</em></h1>
+          <p class="hero__text reveal">
+            Да, мы любим деньги. Все любят. Но мы любим их настолько, чтобы брать их <b>только за реальную работу</b> —
+            и показывать старые запчасти, не договариваясь «за глаза».
+          </p>
+          <ul class="hero__list reveal">
+            <li>Цены в BYN — фиксируем до начала работ</li>
+            <li>Согласуем любую деталь до её замены</li>
+            <li>Своё СТО — без посредников и наценок</li>
+          </ul>
+          <div class="hero__cta reveal">
+            <a href="#booking" class="btn btn--gold">Записаться на сервис</a>
+            <a href="#services" class="btn btn--ghost">Смотреть цены в BYN</a>
+          </div>
+          <div class="hero__stats reveal">
+            <div class="stat"><b>10&nbsp;лет</b><span>в Минске</span></div>
+            <div class="stat"><b>4700+</b><span>выполненных работ</span></div>
+            <div class="stat"><b>4.9</b><span>средняя оценка</span></div>
+            <div class="stat"><b>0&nbsp;BYN</b><span>диагностика по записи</span></div>
+          </div>
+        </div>
+        <div class="hero__card reveal">
+          <div class="hero__card-inner">
+            <h3>Экспресс-запись</h3>
+            <p>Оставьте телефон — перезвоним за 15 минут, зарегистрируем на удобное время.</p>
+            <a class="btn btn--gold btn--full" href="#booking">Хочу записаться</a>
+            <p class="hero__note">Без спама. Без «менеджера Антона». Только мастер.</p>
+          </div>
+        </div>
+      </div>
+      <div class="hero__scroll" aria-hidden="true"><span></span></div>
+    </section>
+
+    <!-- ====================== УСЛУГИ ====================== -->
+    <section class="section services" id="services">
+      <div class="container">
+        <div class="section__head reveal">
+          <p class="section__label">Услуги и цены</p>
+          <h2>Что мы делаем <em>за ваши рубли</em></h2>
+          <p class="section__sub">Все цены — в белорусских рублях. Не «от 20 у.е.» и не «по факту». Указали — значит указали.</p>
+        </div>
+
+        <div class="services__grid">
+          <!-- Карточки услуг -->
+          <article class="service-card reveal">
+            <div class="service-card__img">
+              <img src="https://images.pexels.com/photos/10490611/pexels-photo-10490611.jpeg?auto=compress&cs=tinysrgb&h=650&w=940" alt="Диагностика двигателя" loading="lazy"/>
+            </div>
+            <div class="service-card__body">
+              <h3>Диагностика двигателя и подвески</h3>
+              <p>Найдём, где стучит, скрипит и жрёт топливо. Покажем на экране, объясним на пальцах.</p>
+              <div class="service-card__foot">
+                <span class="price">от 20 BYN</span>
+                <a href="#booking" class="link" data-service="Диагностика двигателя и подвески">Записаться →</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-card__img">
+              <img src="https://images.pexels.com/photos/13065690/pexels-photo-13065690.jpeg?auto=compress&cs=tinysrgb&h=650&w=940" alt="Замена масла" loading="lazy"/>
+            </div>
+            <div class="service-card__body">
+              <h3>Замена масла и фильтров</h3>
+              <p>Масло, фильтр, 20 минут — и двигатель снова счастлив. Масло ваше или наше, как хотите.</p>
+              <div class="service-card__foot">
+                <span class="price">от 25 BYN</span>
+                <a href="#booking" class="link" data-service="Замена масла и фильтров">Записаться →</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-card__img">
+              <img src="https://images.pexels.com/photos/7196452/pexels-photo-7196452.jpeg?auto=compress&cs=tinysrgb&h=650&w=940" alt="Ремонт кондиционера" loading="lazy"/>
+            </div>
+            <div class="service-card__body">
+              <h3>Кондиционеры и климат</h3>
+              <p>Заправка, диагностика, поиск утечки. Летом — очереди, зимой — пусто, записывайтесь заранее.</p>
+              <div class="service-card__foot">
+                <span class="price">от 60 BYN</span>
+                <a href="#booking" class="link" data-service="Кондиционеры и климат">Записаться →</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-card__img">
+              <img src="https://images.pexels.com/photos/34277923/pexels-photo-34277923.jpeg?auto=compress&cs=tinysrgb&h=650&w=940" alt="Ремонт тормозов" loading="lazy"/>
+            </div>
+            <div class="service-card__body">
+              <h3>Тормозная система</h3>
+              <p>Колодки, диски, суппорты, жидкость. Тормоза — то, на чём экономить плохая идея.</p>
+              <div class="service-card__foot">
+                <span class="price">от 40 BYN</span>
+                <a href="#booking" class="link" data-service="Тормозная система">Записаться →</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-card__img">
+              <img src="https://images.pexels.com/photos/40649186/pexels-photo-40649186.jpeg?auto=compress&cs=tinysrgb&h=650&w=940" alt="Автоэлектрика" loading="lazy"/>
+            </div>
+            <div class="service-card__body">
+              <h3>Автоэлектрика</h3>
+              <p>Генераторы, стартеры, проводка, датчики. Найдём даже ту «болячку», о которой молчат другие.</p>
+              <div class="service-card__foot">
+                <span class="price">от 35 BYN</span>
+                <a href="#booking" class="link" data-service="Автоэлектрика">Записаться →</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-card__img">
+              <img src="https://images.pexels.com/photos/8478259/pexels-photo-8478259.jpeg?auto=compress&cs=tinysrgb&h=650&w=940" alt="Плановое ТО" loading="lazy"/>
+            </div>
+            <div class="service-card__body">
+              <h3>Плановое ТО</h3>
+              <p>Полный регламент по вашему пробегу: от масла до салонного фильтра. Список работ — заранее.</p>
+              <div class="service-card__foot">
+                <span class="price">от 90 BYN</span>
+                <a href="#booking" class="link" data-service="Плановое ТО">Записаться →</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-card__img">
+              <img src="https://images.pexels.com/photos/6870307/pexels-photo-6870307.jpeg?auto=compress&cs=tinysrgb&h=650&w=940" alt="Ремонт подвески" loading="lazy"/>
+            </div>
+            <div class="service-card__body">
+              <h3>Подвеска и рулевое</h3>
+              <p>Стойки, рычаги, сайлентблоки, рулевые рейки. Чтобы машина шла ровно, а не «как придётся».</p>
+              <div class="service-card__foot">
+                <span class="price">от 50 BYN</span>
+                <a href="#booking" class="link" data-service="Подвеска и рулевое">Записаться →</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-card__img">
+              <img src="https://images.pexels.com/photos/8478228/pexels-photo-8478228.jpeg?auto=compress&cs=tinysrgb&h=650&w=940" alt="Обслуживание АКПП" loading="lazy"/>
+            </div>
+            <div class="service-card__body">
+              <h3>Обслуживание АКПП</h3>
+              <p>Замена масла в автомате, адаптация, диагностика ошибок. Коробка скажет спасибо.</p>
+              <div class="service-card__foot">
+                <span class="price">от 120 BYN</span>
+                <a href="#booking" class="link" data-service="Обслуживание АКПП">Записаться →</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="service-card service-card--note reveal">
+            <div class="service-card__note-inner">
+              <h3>А кузовщину?</h3>
+              <p>Не делаем и не будем. Зато во всём остальном — честно скажем, если сервис вам не нужен.</p>
+              <p class="service-card__punchline">Таких, как мы, — чуть меньше, чем все.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================== ПОЧЕМУ МЫ ====================== -->
+    <section class="section why" id="why">
+      <div class="container">
+        <div class="section__head reveal">
+          <p class="section__label">Почему мы</p>
+          <h2>Меньше слов — <em>больше металла</em></h2>
+        </div>
+        <div class="why__grid">
+          <div class="why__card reveal">
+            <span class="why__num">01</span>
+            <h3>Фиксируем цену до работ</h3>
+            <p>«По факту выйдет дороже» — не про нас. Смета есть, вы её видели, приложить её к машине не можем, но вам — на бумаге и в мессенджере.</p>
+          </div>
+          <div class="why__card reveal">
+            <span class="why__num">02</span>
+            <h3>Показываем старые детали</h3>
+            <p>Любите убедиться, что за вас реально взялись? Приносим в пакетике то, что сняли. Пакетик идёт бесплатно.</p>
+          </div>
+          <div class="why__card reveal">
+            <span class="why__num">03</span>
+            <h3>Не навязываем лишнего</h3>
+            <p>Если узел ещё поживёт — так и скажем. Нам выгодно, чтобы вы вернулись, а не чтобы вы поругались с нами один раз и навсегда.</p>
+          </div>
+          <div class="why__card reveal">
+            <span class="why__num">04</span>
+            <h3>Гарантия на работы</h3>
+            <p>До 12 месяцев или 10 000 км на большинство видов работ. Условия — простые и без мелкого шрифта.</p>
+          </div>
+          <div class="why__card reveal">
+            <span class="why__num">05</span>
+            <h3>Своё СТО, свои мастера</h3>
+            <p>Никаких «субподрядчиков, которые сегодня на больничном». Те же люди — каждый раз.</p>
+          </div>
+          <div class="why__card reveal">
+            <span class="why__num">06</span>
+            <h3>Удобно по времени</h3>
+            <p>Запись на конкретное время, замена масла за 20 минут, кофе на территории. Работаем и в субботу.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================== ОТЗЫВЫ ====================== -->
+    <section class="section reviews" id="reviews">
+      <div class="container">
+        <div class="section__head reveal">
+          <p class="section__label">Отзывы</p>
+          <h2>Что говорят <em>наши клиенты</em></h2>
+        </div>
+        <div class="reviews__grid">
+          <figure class="review reveal">
+            <div class="stars" aria-label="5 из 5">★★★★★</div>
+            <blockquote>«Приехал на диагностику — отпустили через 40 минут со словами "у вас всё нормально, приезжайте через 10 тысяч". Ни разу такого не было.»</blockquote>
+            <figcaption>Андрей, Volvo XC90</figcaption>
+          </figure>
+          <figure class="review reveal">
+            <div class="stars" aria-label="5 из 5">★★★★★</div>
+            <blockquote>«Записался на замену масла в пятницу вечером, сделали за вечер. Цену назвали сразу, по факту — на 3 рубля меньше. Три!»</blockquote>
+            <figcaption>Дмитрий, VW Passat</figcaption>
+          </figure>
+          <figure class="review reveal">
+            <div class="stars" aria-label="5 из 5">★★★★★</div>
+            <blockquote>«Нашли косяк электрики, который два СТО до этого "лечили" заменой АКБ за 400 рублей. Здесь — 60 рублей и всё работает.»</blockquote>
+            <figcaption>Игорь, Peugeot 308</figcaption>
+          </figure>
+          <figure class="review reveal">
+            <div class="stars" aria-label="5 из 5">★★★★★</div>
+            <blockquote>«Заправили кондиционер за час, дали честную гарантию. Летом — спасение, рекомендую всем знакомым.»</blockquote>
+            <figcaption>Ольга, Kia Rio</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================== ФОРМА ЗАПИСИ ====================== -->
+    <section class="section booking" id="booking">
+      <div class="container">
+        <div class="booking__box reveal">
+          <div class="booking__info">
+            <p class="section__label">Запись</p>
+            <h2>Запишитесь <em>за одну минуту</em></h2>
+            <p>Оставьте контакты — мастер перезвонит, уточнит детали и назовёт точную цену ещё до того, как вы заедете.</p>
+            <ul class="booking__benefits">
+              <li>Перезвоним в течение 15 минут в рабочее время</li>
+              <li>Сразу скажем «сколько это будет стоить в BYN»</li>
+              <li>Подберём свободное окно под ваш график</li>
+            </ul>
+            <div class="booking__contacts">
+              <a href="tel:+375290000000" class="contact-chip">+375 (29) 000-00-00</a>
+              <a href="https://t.me/jadny_mehanik" target="_blank" rel="noopener" class="contact-chip">Telegram</a>
+              <a href="https://viber.com/jadny_mehanik" target="_blank" rel="noopener" class="contact-chip">Viber</a>
+              <a href="https://instagram.com/jadny.mehanik" target="_blank" rel="noopener" class="contact-chip">Instagram</a>
+            </div>
+          </div>
+
+          <form class="booking__form" id="booking-form" novalidate>
+            <h3>Форма записи</h3>
+            <div class="field">
+              <label for="f-name">Ваше имя</label>
+              <input type="text" id="f-name" name="name" placeholder="Как к вам обращаться?" required />
+            </div>
+            <div class="field">
+              <label for="f-phone">Телефон</label>
+              <input type="tel" id="f-phone" name="phone" placeholder="+375 (__) ___-__-__" required />
+            </div>
+            <div class="field">
+              <label for="f-car">Автомобиль</label>
+              <input type="text" id="f-car" name="car" placeholder="Например, VW Passat B7" required />
+            </div>
+            <div class="field">
+              <label for="f-service">Услуга</label>
+              <select id="f-service" name="service" required>
+                <option value="">Выберите услугу</option>
+                <option>Диагностика двигателя и подвески</option>
+                <option>Замена масла и фильтров</option>
+                <option>Кондиционеры и климат</option>
+                <option>Тормозная система</option>
+                <option>Автоэлектрика</option>
+                <option>Плановое ТО</option>
+                <option>Подвеска и рулевое</option>
+                <option>Обслуживание АКПП</option>
+                <option>Другое / не знаю, что сломалось</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="f-comment">Комментарий</label>
+              <textarea id="f-comment" name="comment" rows="3" placeholder="Что беспокоит в машине?"></textarea>
+            </div>
+            <button type="submit" class="btn btn--gold btn--full">Отправить заявку</button>
+            <p class="form-note">Нажимая кнопку, вы соглашаетесь с обработкой данных. Спамить не будем — это ниже нашего достоинства.</p>
+            <div class="form-success" id="form-success" hidden>
+              <b>Заявка принята!</b> Перезвоним в течение 15 минут в рабочее время.
+            </div>
+            <div class="form-error" id="form-error" hidden>
+              Проверьте, пожалуйста: имя, телефон и услуга — обязательные поля.
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================== КОНТАКТЫ / КАРТА ====================== -->
+    <section class="section contacts" id="contacts">
+      <div class="container">
+        <div class="section__head reveal">
+          <p class="section__label">Контакты</p>
+          <h2>Как нас <em>найти</em></h2>
+        </div>
+        <div class="contacts__grid">
+          <div class="contacts__info reveal">
+            <h3>СТО «Жадный Механик»</h3>
+            <p class="contacts__addr">г. Минск, ул. Заводская, 25 (вымышленный адрес — для примера)</p>
+            <div class="contacts__rows">
+              <div class="contacts__row"><span>Телефон</span><a href="tel:+375290000000">+375 (29) 000-00-00</a></div>
+              <div class="contacts__row"><span>Режим работы</span><b>Пн–Сб: 8:00–20:00, Вс: выходной</b></div>
+              <div class="contacts__row"><span>Telegram</span><a href="https://t.me/jadny_mehanik" target="_blank" rel="noopener">@jadny_mehanik</a></div>
+              <div class="contacts__row"><span>Viber</span><a href="https://viber.com/jadny_mehanik" target="_blank" rel="noopener">чат Viber</a></div>
+              <div class="contacts__row"><span>Instagram</span><a href="https://instagram.com/jadny.mehanik" target="_blank" rel="noopener">@jadny.mehanik</a></div>
+              <div class="contacts__row"><span>E-mail</span><a href="mailto:hello@jadny.by">hello@jadny.by</a></div>
+            </div>
+            <p class="contacts__hint">Заедете со стороны завода — не пугайтесь синего забора, это ещё не мы. Наш вход — под золотой вывеской.</p>
+          </div>
+          <div class="contacts__map reveal">
+            <iframe
+              src="https://www.openstreetmap.org/export/embed.html?bbox=27.52%2C53.88%2C27.60%2C53.92&layer=mapnik&marker=53.9000%2C27.5600"
+              title="Карта Минска — СТО «Жадный Механик»"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+            ></iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================== ФУТЕР ====================== -->
+    <footer class="footer">
+      <div class="container footer__inner">
+        <p>© <span id="year"></span> СТО «Жадный Механик» · Минск. Цены на сайте — в белорусских рублях и могут меняться. Точный расчёт — перед началом работ.</p>
+        <div class="footer__links">
+          <a href="https://t.me/jadny_mehanik" target="_blank" rel="noopener">Telegram</a>
+          <a href="https://viber.com/jadny_mehanik" target="_blank" rel="noopener">Viber</a>
+          <a href="https://instagram.com/jadny.mehanik" target="_blank" rel="noopener">Instagram</a>
+        </div>
+      </div>
+    </footer>
+
+    <script type="module" src="script.js"></script>
+  </body>
+</html>
