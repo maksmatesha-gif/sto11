@@ -38,7 +38,14 @@
   }, { passive: true });
 
   // Header depth on scroll.
-  const updateHeader = () => header?.classList.toggle("scrolled", window.scrollY > 12);
+  const bar = document.getElementById("progress");
+  const updateHeader = () => {
+    header?.classList.toggle("scrolled", window.scrollY > 12);
+    if (bar) {
+      const max = document.documentElement.scrollHeight - window.innerHeight;
+      bar.style.transform = "scaleX(" + (max > 0 ? Math.min(window.scrollY / max, 1) : 0) + ")";
+    }
+  };
   updateHeader();
   window.addEventListener("scroll", updateHeader, { passive: true });
 
