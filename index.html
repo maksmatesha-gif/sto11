@@ -2,7 +2,7 @@
 <html lang="ru">
   <head>
     <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
     <title>СТО «Честный Механик» — Ремонт в Минске. Честные цены в BYN</title>
     <meta name="description" content="Сервис в Минске: ТО, электрика, кондиционеры, тормоза, диагностика. Цены в белорусских рублях, без сюрпризов. Кузовщину не делаем — честно." />
     <link rel="icon" type="image/svg+xml" href="favicon.svg" />
@@ -27,7 +27,7 @@
           </svg>
           <span class="logo__text">ЧЕСТНЫЙ&nbsp;МЕХАНИК<span class="logo__sub">СТО · Минск</span></span>
         </a>
-        <nav class="nav" id="nav">
+        <nav class="nav" id="nav" aria-label="Основная навигация">
           <a href="#services">Услуги и цены</a>
           <a href="#why">Почему мы</a>
           <a href="#reviews">Отзывы</a>
@@ -36,12 +36,13 @@
         <div class="header__actions">
           <a class="phone" href="tel:+375290000000">+375 (29) 000-00-00</a>
           <a class="btn btn--gold btn--small" href="#booking">Записаться</a>
-          <button class="burger" id="burger" aria-label="Меню" aria-expanded="false">
+          <button class="burger" id="burger" aria-label="Открыть меню" aria-expanded="false" aria-controls="nav" type="button">
             <span></span><span></span><span></span>
           </button>
         </div>
       </div>
     </header>
+    <div class="menu-backdrop" id="menu-backdrop" aria-hidden="true"></div>
 
     <!-- ====================== ГЕРОЙ ====================== -->
     <section class="hero">
@@ -402,6 +403,6 @@
       </div>
     </footer>
 
-    <script type="module" src="script.js"></script>
+    <script src="script.js" defer></script>
   </body>
 </html>
