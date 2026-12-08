@@ -48,27 +48,39 @@ const success = document.getElementById('form-success');
 const errorBox = document.getElementById('form-error');
 
 if (form) {
-  form.addEventListener('submit', (e) => {
+  form.noValidate = true; // своя проверка; без JS работает проверка браузера
+  const button = form.querySelector('button[type="submit"]');
+  const showError = (text) => { errorBox.textContent = text; errorBox.hidden = false; };
+
+  form.addEventListener('submit', async (e) => {
     e.preventDefault();
-    if (success) success.hidden = true;
-    if (errorBox) errorBox.hidden = true;
+    success.hidden = true;
+    errorBox.hidden = true;
 
-    const name = form.name.value.trim();
-    const phone = form.phone.value.trim();
-    const service = form.service.value;
-    const consent = form.consent && form.consent.checked;
-
-    const phoneDigits = phone.replace(/\D/g, '');
-    if (!name || phoneDigits.length < 9 || !service || !consent) {
-      if (errorBox) errorBox.hidden = false;
+    const f = form.elements;
+    const digits = f.namedItem('phone').value.replace(/\D/g, '');
+    if (!f.namedItem('name').value.trim() || digits.length < 9 || !f.namedItem('service').value || !f.namedItem('consent').checked) {
+      showError('Проверьте имя, телефон, услугу и согласие на обработку данных — они обязательны.');
+      return;
+    }
+    if (!f.namedItem('email').checkValidity()) {
+      showError('Проверьте e-mail или оставьте поле пустым.');
       return;
     }
 
-    // Здесь мог бы быть бэкенд. Пока просто показываем успех.
-    form.reset();
-    if (success) {
+    button.disabled = true;
+    button.textContent = 'Отправляем…';
+    try {
+      const res = await fetch(form.action, { method: 'POST', headers: { Accept: 'application/json' }, body: new FormData(form) });
+      const data = await res.json();
+      if (!res.ok || !data.success) throw new Error(data.message);
+      form.reset();
       success.hidden = false;
-      success.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+    } catch (err) {
+      showError('Не удалось отправить заявку. Позвоните нам: +375 (29) 358-84-28.');
+    } finally {
+      button.disabled = false;
+      button.textContent = 'Отправить заявку';
     }
   });
 }

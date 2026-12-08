@@ -8,7 +8,7 @@
     <link rel="icon" type="image/svg+xml" href="favicon.svg" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Oswald:wght@500;600;700&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet" />
     <link rel="stylesheet" href="style.css" />
   </head>
   <body>
@@ -20,7 +20,7 @@
           <svg class="logo__icon" viewBox="0 0 48 48" fill="none" aria-hidden="true">
             <circle cx="24" cy="24" r="21" stroke="currentColor" stroke-width="3"/>
             <path d="M24 8a16 16 0 0 0 0 32 16 16 0 0 1 0-32z" fill="currentColor"/>
-            <circle cx="24" cy="24" r="5" fill="#0d0f12"/>
+            <circle cx="24" cy="24" r="5" fill="#050505"/>
           </svg>
           <span class="logo__text">ОЛРАЙТАВТО<span class="logo__sub">СТО · Минск</span></span>
         </a>
@@ -53,8 +53,8 @@
       <div class="hero__bg" aria-hidden="true"></div>
       <div class="container hero__inner">
         <div class="hero__content">
-          <p class="hero__label reveal">СТО в Минске · ул. Тимирязева, 114</p>
-          <h1 class="reveal">Ремонт и ТО автомобилей <em>без лишних слов</em></h1>
+          <p class="hero__tag reveal">СТО в Минске · ул. Тимирязева, 114</p>
+          <h1 class="hero__title reveal">Ремонт и ТО автомобилей <em>без лишних слов</em></h1>
           <p class="hero__text reveal">
             Диагностика, электрика, двигатель, подвеска, тормоза, плановое ТО.
             Фиксируем цену до начала работ и показываем снятые детали.
@@ -330,7 +330,10 @@
             </div>
           </div>
 
-          <form class="booking__form" id="booking-form" novalidate>
+          <form class="booking__form" id="booking-form" action="https://api.web3forms.com/submit" method="POST">
+            <input type="hidden" name="access_key" value="77de886a-f08e-47b2-8670-f0d26f154ef3" />
+            <input type="hidden" name="subject" value="Новая заявка с сайта ОлрайтАвто" />
+            <input type="checkbox" name="botcheck" tabindex="-1" autocomplete="off" hidden />
             <h3>Форма записи</h3>
             <div class="field">
               <label for="f-name">Ваше имя</label>
@@ -339,6 +342,10 @@
             <div class="field">
               <label for="f-phone">Телефон</label>
               <input type="tel" id="f-phone" name="phone" placeholder="+375 (__) ___-__-__" required />
+            </div>
+            <div class="field">
+              <label for="f-email">E-mail (необязательно)</label>
+              <input type="email" id="f-email" name="email" placeholder="name@mail.by" autocomplete="email" />
             </div>
             <div class="field">
               <label for="f-car">Автомобиль</label>
@@ -362,7 +369,7 @@
             </div>
             <div class="field">
               <label for="f-comment">Комментарий</label>
-              <textarea id="f-comment" name="comment" rows="3" placeholder="Что беспокоит в машине?"></textarea>
+              <textarea id="f-comment" name="message" rows="3" placeholder="Что беспокоит в машине?"></textarea>
             </div>
             <div class="field field--checkbox">
               <label class="checkbox-label">
@@ -372,10 +379,10 @@
             </div>
             <button type="submit" class="btn btn--gold btn--full">Отправить заявку</button>
             <p class="form-note">Без спама. Данные используем только для связи по заявке.</p>
-            <div class="form-success" id="form-success" hidden>
+            <div class="form-success" id="form-success" role="status" hidden>
               <b>Заявка принята!</b> Перезвоним в рабочее время.
             </div>
-            <div class="form-error" id="form-error" hidden>
+            <div class="form-error" id="form-error" role="alert" hidden>
               Проверьте, пожалуйста: имя, телефон, услуга и согласие на обработку данных — обязательны.
             </div>
           </form>
